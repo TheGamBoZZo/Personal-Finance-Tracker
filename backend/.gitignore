@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Env
+.env
+.env.local
+
+# Uploads (runtime)
+uploads/
+
+# Alembic
+# Keep versions tracked, ignore nothing here
+
+# IDE
+.idea/
+.vscode/
+*.swp
